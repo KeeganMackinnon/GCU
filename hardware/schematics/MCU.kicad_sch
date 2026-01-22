@@ -7536,6 +7536,15 @@
 				(hide yes)
 			)
 		)
+		(property "Digikey Part Number" "NUP2202W1T2GOSCT-ND"
+			(at 193.04 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "6"
 			(uuid "0ada9312-2916-4423-bd53-36547789cae0")
 		)
@@ -8258,7 +8267,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/560112110023.pdf"
 			(at 71.12 161.29 0)
 			(effects
 				(font
@@ -8269,6 +8278,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 71.12 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "732-560112110023CT-ND"
+			(at 71.12 161.29 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8325,7 +8343,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.vishay.com/docs/20034/rca.pdf"
 			(at 204.47 110.49 0)
 			(effects
 				(font
@@ -8336,6 +8354,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 204.47 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "541-RCA04025K10FKEDCT-ND"
+			(at 204.47 110.49 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8377,7 +8404,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STM32F446RETx"
+		(property "Value" "STM32F446RET6"
 			(at 146.9233 156.21 0)
 			(effects
 				(font
@@ -8406,6 +8433,15 @@
 			)
 		)
 		(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 512KB flash, 128KB RAM, 180 MHz, 1.8-3.6V, 50 GPIO, LQFP64"
+			(at 142.24 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "497-15376-ND"
 			(at 142.24 107.95 0)
 			(effects
 				(font
@@ -8857,7 +8893,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/560112110232.pdf"
 			(at 193.04 80.01 0)
 			(effects
 				(font
@@ -8868,6 +8904,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 193.04 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "732-560112110232CT-ND"
+			(at 193.04 80.01 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9221,7 +9266,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/560112120002.pdf"
 			(at 203.2 80.01 0)
 			(effects
 				(font
@@ -9232,6 +9277,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 203.2 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "732-560112120002CT-ND"
+			(at 203.2 80.01 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9299,6 +9353,15 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 105.41 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "108-PTS647SK38SMTR2LFSCT-ND"
 			(at 105.41 60.96 0)
 			(effects
 				(font
@@ -9501,7 +9564,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.vishay.com/docs/20034/rca.pdf"
 			(at 210.82 110.49 0)
 			(effects
 				(font
@@ -9512,6 +9575,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 210.82 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "541-RCA04025K10FKEDCT-ND"
+			(at 210.82 110.49 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9636,7 +9708,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL10B475KQ8NQNC_Spec.pdf"
 			(at 116.84 143.51 0)
 			(effects
 				(font
@@ -9646,6 +9718,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 116.84 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "1276-2087-1-ND"
 			(at 116.84 143.51 0)
 			(effects
 				(font
@@ -9925,7 +10006,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "~https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/926/CL_Series_MLCC_ds.pdf"
 			(at 186.69 44.45 0)
 			(effects
 				(font
@@ -9935,6 +10016,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 186.69 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "1276-2872-1-ND"
 			(at 186.69 44.45 0)
 			(effects
 				(font
@@ -10217,7 +10307,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/560112120017.pdf"
 			(at 171.45 105.41 0)
 			(effects
 				(font
@@ -10228,6 +10318,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 171.45 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "732-560112120017CT-ND"
+			(at 171.45 105.41 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10363,7 +10462,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
 			(at 39.37 161.29 0)
 			(effects
 				(font
@@ -10374,6 +10473,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 39.37 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "RNCP0805FTD10K0"
+			(at 39.37 161.29 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10441,6 +10549,15 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 105.41 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "108-PTS647SK38SMTR2LFSCT-ND"
 			(at 105.41 72.39 0)
 			(effects
 				(font
@@ -10760,7 +10877,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/560112120017.pdf"
 			(at 116.84 118.11 0)
 			(effects
 				(font
@@ -10771,6 +10888,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 116.84 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "732-560112120017CT-ND"
+			(at 116.84 118.11 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10896,7 +11022,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/41/CL05B105KQ5NQNC_Spec.pdf"
 			(at 257.81 44.45 0)
 			(effects
 				(font
@@ -10906,6 +11032,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 257.81 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "1276-1513-1-ND"
 			(at 257.81 44.45 0)
 			(effects
 				(font
@@ -10974,6 +11109,15 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 233.68 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "2073-USB4085-GF-ACT-ND"
 			(at 233.68 95.25 0)
 			(effects
 				(font
@@ -11219,7 +11363,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/560112110176.pdf"
 			(at 182.88 80.01 0)
 			(effects
 				(font
@@ -11230,6 +11374,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 182.88 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "732-560112110176CT-ND"
+			(at 182.88 80.01 90)
 			(effects
 				(font
 					(size 1.27 1.27)

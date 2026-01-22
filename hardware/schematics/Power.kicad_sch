@@ -2768,7 +2768,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/560112110019.pdf"
 			(at 128.27 95.25 0)
 			(effects
 				(font
@@ -2779,6 +2779,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 128.27 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "732-560112110019CT-ND"
+			(at 128.27 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2819,7 +2828,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "GRN"
 			(at 169.2275 80.01 0)
 			(effects
 				(font
@@ -2836,7 +2845,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/895/LTST-C170GKT.pdf"
 			(at 167.64 85.09 0)
 			(effects
 				(font
@@ -2924,7 +2933,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "~https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/926/CL_Series_MLCC_ds.pdf"
 			(at 184.15 105.41 0)
 			(effects
 				(font
@@ -2934,6 +2943,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 184.15 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "1276-2872-1-ND"
 			(at 184.15 105.41 0)
 			(effects
 				(font
@@ -3193,7 +3211,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/41/CL21A226MOQNNNE_Spec.pdf"
 			(at 215.9 105.41 0)
 			(effects
 				(font
@@ -3203,6 +3221,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 215.9 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "1276-2909-1-ND"
 			(at 215.9 105.41 0)
 			(effects
 				(font
@@ -3279,6 +3306,15 @@
 				(hide yes)
 			)
 		)
+		(property "Digikey Part Number" "497-1242-1-ND"
+			(at 199.39 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "e916105b-2875-4c74-ab42-132fd75ba283")
 		)
@@ -3344,6 +3380,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 72.39 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "296-TPS629206QDRLRQ1CT-ND"
 			(at 72.39 87.63 0)
 			(effects
 				(font
@@ -3485,7 +3530,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/560112120017.pdf"
 			(at 237.49 101.6 0)
 			(effects
 				(font
@@ -3496,6 +3541,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 237.49 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "732-560112120017CT-ND"
+			(at 237.49 101.6 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3621,7 +3675,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/41/CL32B106KBJNNWE_Spec.pdf"
 			(at 63.5 95.25 0)
 			(effects
 				(font
@@ -3631,6 +3685,15 @@
 			)
 		)
 		(property "Description" "50v X7R"
+			(at 63.5 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "1276-3388-1-ND"
 			(at 63.5 95.25 0)
 			(effects
 				(font
@@ -3886,7 +3949,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
 			(at 139.7 105.41 0)
 			(effects
 				(font
@@ -3897,6 +3960,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 139.7 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "RMCF0402FT34K0CT-ND"
+			(at 139.7 105.41 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3953,7 +4025,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "http://we-online.com/components/products/datasheet/560112110079.pdf"
 			(at 139.7 95.25 0)
 			(effects
 				(font
@@ -3964,6 +4036,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 139.7 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "732-560112110079CT-ND"
+			(at 139.7 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4023,7 +4104,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/560112120002.pdf"
 			(at 152.4 80.01 0)
 			(effects
 				(font
@@ -4033,6 +4114,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 152.4 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "732-560112120002CT-ND"
 			(at 152.4 80.01 0)
 			(effects
 				(font
@@ -4159,7 +4249,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/41/CL21A226MOQNNNE_Spec.pdf"
 			(at 152.4 95.25 0)
 			(effects
 				(font
@@ -4169,6 +4259,15 @@
 			)
 		)
 		(property "Description" "10"
+			(at 152.4 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "1276-2909-1-ND"
 			(at 152.4 95.25 0)
 			(effects
 				(font
@@ -4372,7 +4471,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/560112120002.pdf"
 			(at 215.9 95.25 0)
 			(effects
 				(font
@@ -4382,6 +4481,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 215.9 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "732-560112120002CT-ND"
 			(at 215.9 95.25 0)
 			(effects
 				(font
@@ -4439,7 +4547,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 76.2 104.14 0)
 			(effects
 				(font
@@ -4450,6 +4558,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 76.2 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "YAG3269CT-ND"
+			(at 76.2 104.14 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4489,7 +4606,7 @@
 				)
 			)
 		)
-		(property "Value" "600"
+		(property "Value" "604"
 			(at 158.75 85.09 90)
 			(effects
 				(font
@@ -4506,7 +4623,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RNCP.pdf"
 			(at 158.75 85.09 0)
 			(effects
 				(font
@@ -4517,6 +4634,15 @@
 		)
 		(property "Description" "Resistor"
 			(at 158.75 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "RNCP0805FTD604RCT-ND"
+			(at 158.75 85.09 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4557,7 +4683,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "GRN"
 			(at 247.9675 96.52 0)
 			(effects
 				(font
@@ -4574,7 +4700,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/895/LTST-C170GKT.pdf"
 			(at 246.38 101.6 0)
 			(effects
 				(font

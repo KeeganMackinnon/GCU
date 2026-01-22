@@ -2187,6 +2187,15 @@
 				(hide yes)
 			)
 		)
+		(property "Digikey Part Number" "1727-1306-1-ND"
+			(at 177.8 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "466c8480-4ed7-4367-90a2-786d6437d597")
 		)
@@ -2241,7 +2250,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/41/CL05B105KQ5NQNC_Spec.pdf"
 			(at 205.74 71.12 0)
 			(effects
 				(font
@@ -2251,6 +2260,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 205.74 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "1276-1513-1-ND"
 			(at 205.74 71.12 0)
 			(effects
 				(font
@@ -2308,7 +2326,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/560112110019.pdf"
 			(at 160.02 130.81 0)
 			(effects
 				(font
@@ -2318,6 +2336,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 160.02 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "732-560112110019CT-ND"
 			(at 160.02 130.81 0)
 			(effects
 				(font
@@ -2544,6 +2571,15 @@
 				(hide yes)
 			)
 		)
+		(property "Digikey Part Number" "IRLML6244TRPBFCT-ND"
+			(at 157.48 120.65 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "3"
 			(uuid "dfe3f192-0e84-4a11-94dc-6648b3c35c77")
 		)
@@ -2742,6 +2778,15 @@
 			)
 		)
 		(property "Description" "High-Speed CAN Transceiver, 1Mbps, 5V supply, Vio pin, -40C to +125C, SOIC-8"
+			(at 135.89 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "MCP2562-E/SN-ND"
 			(at 135.89 101.6 0)
 			(effects
 				(font
@@ -2961,7 +3006,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/560112110025.pdf"
 			(at 152.4 110.49 0)
 			(effects
 				(font
@@ -2971,6 +3016,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 152.4 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "732-560112110025CT-ND"
 			(at 152.4 110.49 0)
 			(effects
 				(font
@@ -3095,7 +3149,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/560112110008.pdf"
 			(at 154.94 130.81 0)
 			(effects
 				(font
@@ -3105,6 +3159,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 154.94 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Digikey Part Number" "732-560112110008CT-ND"
 			(at 154.94 130.81 0)
 			(effects
 				(font

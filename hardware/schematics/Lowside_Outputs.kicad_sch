@@ -1435,6 +1435,15 @@
 				(hide yes)
 			)
 		)
+		(property "Digikey Part Number" "497-14323-1-ND"
+			(at 135.89 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "6"
 			(uuid "52ab462f-327a-47c0-98df-7d472c72775f")
 		)
